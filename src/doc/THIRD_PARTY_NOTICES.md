@@ -17,7 +17,7 @@ instructions in this repository.
 | Reference-LAPACK and reference BLAS | 3.12.1 | Copyright (c) 1992-2023 University of Tennessee and University of Tennessee Research Foundation; 2000-2023 University of California, Berkeley; 2006-2023 University of Colorado Denver | BSD 3-Clause |
 | LAPACKE | 3.12.1 | Copyright (c) 2012, Intel Corporation | BSD 3-Clause |
 | ARPACK | 96 | Copyright (c) 2001, Rice University; D.C. Sorensen, R.B. Lehoucq, C. Yang, and K. Maschhoff | Rice BSD Software License |
-| SPOOLES | 2.2 | Clemens J. A. Ferreira | Public domain |
+| SPOOLES | 2.2 | Developed by members of the Mathematics and Engineering Analysis Unit of Boeing Phantom Works | Public domain |
 | Pthreads-win32 | 2.9.1 | Copyright (C) 1998 John E. Bossom; Copyright (C) 1999, 2006 Pthreads-win32 contributors; Copyright (C) 2001, 2006 Ross P. Johnson | GNU Lesser General Public License, version 2.1 |
 | GLUT | 3.7.6 | Copyright 1994-1996 Mark J. Kilgard | Mark J. Kilgard GLUT notice |
 | MinGW-w64 runtime and GCC runtime | 4.8.2 | MinGW-w64 project and GCC project | MinGW-w64/GCC licenses and runtime exceptions |

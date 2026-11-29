@@ -1,4 +1,8 @@
-SPOOLES 2.2 Public Domain Notice
+SPOOLES 2.2
 
-This release is entirely within the public domain; there are no licensing
-restrictions, and there is no warranty of any sort.
+The SPOOLES library was developed by members of the Mathematics and
+Engineering Analysis Unit of Boeing Phantom Works.
+
+This release is entirely within the public domain;
+there are no licensing restrictions,
+and there is no warranty of any sort.
