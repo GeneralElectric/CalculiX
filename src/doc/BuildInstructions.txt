@@ -25,8 +25,9 @@ already have the correct tools installed on your system.
 
 2) Download and install wget, MinGW-w64 and Make (see reference list below).
 
-3) Download and install Git Bash (recommended - this provides a MSYS shell),
-   or alternatively install MSYS directly (see reference list below).
+3) Download and install Git Bash (see reference list below). A separate MSYS
+   installation may be used for building only; stand-alone package creation
+   requires the pinned Git Bash environment described below.
 
 4) Obtain a copy of the CalculiX build script and patches directory.
    If using HTTPS use:
@@ -79,7 +80,7 @@ URL    : http://www.7-zip.org/a/7z920-x64.msi
 For    : Extracting .zip and .7z files (can also be used to extract .tar.gz, .tar.bz2 etc.)
 
 Name   : MinGW-w64
-Version: 4.8.2 (or above)
+Version: 4.8.2
 URL    : http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/4.8.2/threads-win32/seh/x86_64-4.8.2-release-win32-seh-rt_v3-rev3.7z/download
 For    : Windows port of GCC C/C++ compiler (also includes Fortran compiler).
 
@@ -94,16 +95,22 @@ URL    : http://gnuwin32.sourceforge.net/downlinks/make-bin-zip.php, http://gnuw
 For    : Make utility
 
 Name   : Git (Bash) for Windows
-Version: 2.28.0 (or above)
-URL    : https://git-scm.com/download/win
+Version: 2.28.0
+URL    : https://github.com/git-for-windows/git/releases/tag/v2.28.0.windows.1
 For    : Git and MSYS shell
 
-Name   : MSYS (if not installing Git Bash)
+Name   : MSYS (build-only alternative)
 Version: Latest
 URL    : http://www.mingw.org/download/installer
 For    : Provides Linux-like emulation shell and utilities (eg. find, grep, ls, make etc.) and tools (eg. bison, flex, m4, yacc etc.).
          Only the "mingw-developer-toolkit" and "msys-base" is required, DO NOT download ming32-* compiler packages (we use MinGW-w64 instead).
          Assuming you installed this to the default /c/MinGW directory, you will need to "cp -p make.exe gmake.exe" in /c/MinGW/msys/1.0/bin (unless have Strawberry Perl).
+
+The stand-alone package script supports Git Bash for Windows 2.28.0 with
+MSYS runtime 3.1.6, MinGW-w64 4.8.2, Coreutils 8.32, and dos2unix 7.4.1.
+It checks these versions before packaging. A separate or newer MSYS
+installation may be used to build, but is not supported for creating this
+release package.
 
 
 4. EXAMPLE OUTPUT FROM SOURCING etc/bashrc.mingw

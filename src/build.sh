@@ -267,7 +267,7 @@ install() {
     echo "Installing ..."
 
     cd $INSTALL_DIR
-    cp -p $BUILD_HOME/doc/LICENSE.txt .
+    cp -p $BUILD_HOME/doc/licenses/GPL-2.0.txt LICENSE.txt
     cp -p $BUILD_DIR/CalculiX/ccx_$CCX_VERSION/src/ccx_$CCX_VERSION ccx.exe
     cp -p $BUILD_DIR/CalculiX/ccx_$CCX_VERSION/src/ccx_${CCX_VERSION}_MT ccx_MT.exe
     cp -p $BUILD_DIR/CalculiX/cgx_$CGX_VERSION/src/cgx.exe cgx.exe

@@ -3,9 +3,10 @@
 # Name:          bashrc.mingw
 # Description:   Environemnt setup script for use with MSYS shell for MinGW-based build
 # Author:        Cesare Guardino
-# Last modified: 15 September 2022
+# Last modified: 29 November 2026
 #
-# GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+# Copyright (C) 2016 General Electric Company
+# Copyright (C) 2022-2026 Cesare Guardino
 #######################################################################################
 
 export PROGRAMS_HOME=/c/Apps
