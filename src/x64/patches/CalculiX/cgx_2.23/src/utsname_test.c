@@ -2,10 +2,11 @@
 Name           : utsname_test.c
 Description    : Simple test code for Windows version of uname function for building with MinGW-w64.
 Author         : Cesare Guardino
-Last modified  : 19 January 2016
+Last modified  : 29 November 2026
 Notes          : Partly derived from code in cgx.c.
 
-GE CONFIDENTIAL INFORMATION © 2016 General Electric Company – All Rights Reserved
+Copyright (C) 2016 General Electric Company
+Copyright (C) 2022-2026 Cesare Guardino
 */
 
 #include <stdio.h>

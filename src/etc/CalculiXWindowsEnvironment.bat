@@ -3,9 +3,10 @@ rem ############################################################################
 rem Name:          CalculiXWindowsEnvironment.bat
 rem Description:   Environment setup script for use with Windows CMD prompt shells
 rem Author:        Cesare Guardino
-rem Last modified: 11 October 2022
+rem Last modified: 29 November 2026
 rem 
-rem GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+rem Copyright (C) 2016 General Electric Company
+rem Copyright (C) 2022-2026 Cesare Guardino
 rem #####################################################################################
 
 if defined CALCULIX_ENV_SET goto :eof

@@ -3,9 +3,10 @@
 # Name:          clean.sh
 # Description:   Removes previous build, downloads and output directories
 # Author:        Cesare Guardino
-# Last modified: 19 January 2016
+# Last modified: 29 November 2026
 #
-# GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+# Copyright (C) 2016 General Electric Company
+# Copyright (C) 2022-2026 Cesare Guardino
 #####################################################################################
 
 # {{{ DEFINE UTILITY FUNCTIONS

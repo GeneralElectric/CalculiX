@@ -3,9 +3,10 @@ rem ############################################################################
 rem Name:          setFileAssociations.bat
 rem Description:   Creates CalculiX-specific Windows file type, associations and icons
 rem Author:        Cesare Guardino
-rem Last modified: 19 January 2016
+rem Last modified: 29 November 2026
 rem 
-rem GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+rem Copyright (C) 2016 General Electric Company
+rem Copyright (C) 2022-2026 Cesare Guardino
 rem #####################################################################################
 
 set CALCULIX_ETC_DIR=%~dp0

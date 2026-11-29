@@ -5,7 +5,8 @@
 # Author:        Cesare Guardino
 # Last modified: 29 November 2026
 #
-# GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+# Copyright (C) 2016 General Electric Company
+# Copyright (C) 2022-2026 Cesare Guardino
 #####################################################################################
 
 cd ${0%/*} || exit 1    # run from this directory

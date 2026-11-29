@@ -2,9 +2,10 @@
 # Name:          README.txt
 # Description:   Installation and usage instructions for CalculiX Windows binary package
 # Author:        Cesare Guardino
-# Last modified: 11 October 2022
+# Last modified: 29 November 2026
 #
-# GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
+# Copyright (C) 2016 General Electric Company
+# Copyright (C) 2022-2026 Cesare Guardino
 #####################################################################################
 
 

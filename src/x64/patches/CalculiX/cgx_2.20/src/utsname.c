@@ -4,7 +4,9 @@
 //
 
 // Modified by Cesare Guardino for building with MinGW-w64, 19 January 2016.
-// GE CONFIDENTIAL INFORMATION © 2016 General Electric Company – All Rights Reserved
+// Last modified: 29 November 2026
+// Copyright (C) 2016 General Electric Company
+// Copyright (C) 2022-2026 Cesare Guardino
 
 //#define _WIN32_WINNT 0X0500
 #include <windows.h>
