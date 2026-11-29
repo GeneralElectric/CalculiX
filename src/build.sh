@@ -3,7 +3,7 @@
 # Name:          build.sh
 # Description:   CalculiX build script for MINGW
 # Author:        Cesare Guardino
-# Last modified: 22 April 2016
+# Last modified: 29 November 2026
 #
 # GE CONFIDENTIAL INFORMATION © 2016 General Electric Company - All Rights Reserved
 #####################################################################################
@@ -166,6 +166,15 @@ build_library() {
             make all >> $LOG_FILE 2>&1
             ;;
 
+        LAPACK)
+            LAPACK_PACKAGE_NAME=lapack-3.12.1
+            download $LAPACK_PACKAGE_NAME.tar.gz https://github.com/Reference-LAPACK/lapack/archive/refs/tags/v3.12.1.tar.gz > $LOG_FILE 2>&1
+            extract "$LAPACK_PACKAGE_NAME.tar.gz" gzip >> $LOG_FILE 2>&1
+            patch $LAPACK_PACKAGE_NAME
+            cd $LAPACK_PACKAGE_NAME
+            make all >> $LOG_FILE 2>&1
+            ;;
+
         glut-3.7.6-bin)
             download $PACKAGE-32and64.zip http://www.ece.lsu.edu/xinli/OpenGL/glut-3.7.6-bin-32and64.zip > $LOG_FILE 2>&1
             unzip_dir $PACKAGE-32and64 >> $LOG_FILE 2>&1
@@ -216,6 +225,7 @@ build_libraries() {
     build_library pthreads-w32-2-9-1-release
     build_library SPOOLES.2.2
     build_library ARPACK
+    build_library LAPACK
     build_library glut-3.7.6-bin
     build_library CalculiX
 }
