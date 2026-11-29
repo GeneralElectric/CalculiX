@@ -21,7 +21,11 @@ instructions in this repository.
 | Pthreads-win32 | 2.9.1 | Copyright (C) 1998 John E. Bossom; Copyright (C) 1999, 2006 Pthreads-win32 contributors; Copyright (C) 2001, 2006 Ross P. Johnson | GNU Lesser General Public License, version 2.1 |
 | GLUT | 3.7.6 | Copyright 1994-1996 Mark J. Kilgard | Mark J. Kilgard GLUT notice |
 | MinGW-w64 runtime and GCC runtime | 4.8.2 | MinGW-w64 project and GCC project | MinGW-w64/GCC licenses and runtime exceptions |
-| MSYS and dos2unix utilities | Package-specific | Their respective upstream copyright holders | GNU/GPL, BSD, and package-specific licenses |
+| MSYS2 runtime (`msys-2.0.dll`) | 3.1.6 | Cygwin and MSYS2 contributors | Cygwin API source: LGPLv3 or later; MSYS2 package metadata: GPL (see note) |
+| GNU Coreutils (`rm.exe`, `tail.exe`, `tee.exe`) | 8.32 | Free Software Foundation, Inc. | GNU General Public License, version 3 |
+| GNU libiconv runtime (`msys-iconv-2.dll`) | Bundled with MSYS2 runtime | GNU project | GNU Lesser General Public License, version 2.1 or later |
+| GNU gettext runtime (`msys-intl-8.dll`) | Bundled with MSYS2 runtime | GNU project | GNU Lesser General Public License, version 2.1 or later |
+| dos2unix (`unix2dos.exe`) | 7.4.1 | Copyright (C) 2009-2019 Erwin Waterlander and other contributors | FreeBSD-style 2-clause license |
 
 ## License files
 
@@ -38,20 +42,51 @@ The complete license texts distributed with this package are in the
 - `GLUT.txt`
 - `MINGW-W64.txt`
 - `GCC-GPL-3.0.txt`
+- `LGPL-3.0.txt`
+- `CYGWIN-LINKING-EXCEPTION.txt`
 - `GCC-RUNTIME.txt`
 - `LICENSE_MINGW.txt`
 - `DOS2UNIX.txt`
 
+## Source availability
+
+- The release's `utils/sources/` directory contains the GNU Coreutils 8.32
+  source archive, pinned MSYS2 package recipe, and compatibility patch.
+- It also contains the Pthreads-win32 2.9.1 source archive and the
+  `sched.h` overlay used by this build.
+- The MSYS2 runtime's source is based on the Cygwin
+  [`cygwin-3_1_6-release` source tag](https://sourceware.org/git/newlib-cygwin.git)
+  and the patches in the [pinned MSYS2 runtime recipe](https://github.com/msys2/MSYS2-packages/tree/63bc219cc8e08fd94aa5663026c896bdfa39214e/msys2-runtime).
+- The pinned [dos2unix 7.4.1 package recipe](https://github.com/msys2/MSYS2-packages/tree/2d2e57044ea71f2ad372f851ba89633a46e979cc/dos2unix)
+  identifies its upstream source archive and checksum.
+
 ## Notes
 
 - The `GPL-2.0.txt` file applies to CalculiX CCX and CGX source code.
+- The GNU GPLv3 text in `GCC-GPL-3.0.txt` applies to GCC and Coreutils.
 - The LAPACK license applies to the Reference-LAPACK and reference BLAS
   libraries built in the 2.24 Windows build.
 - Pthreads-win32 is distributed under LGPL 2.1. The package's LGPL notice
   and copyright notice are reproduced in `PTHREADS-WIN32-COPYING.txt` and
   `LGPL-2.1.txt`.
+- `LGPL-2.1.txt` also applies to the bundled libiconv and gettext runtimes.
 - SPOOLES 2.2 is released into the public domain; the upstream notice is
   reproduced in `SPOOLES.txt`.
 - MinGW-w64 and GCC runtime libraries are distributed with the package.
   Their licensing is recorded separately from the upstream application
   licenses.
+- The pinned MSYS2 runtime recipe labels its package `GPL` without naming a
+  GPL version. The [Cygwin licensing page](https://cygwin.com/licensing.html)
+  states that the Cygwin API library is LGPLv3 or later and documents a
+  linking exception. The `msys-2.0.dll` binary derives from that API, but
+  those sources do not make the applicability of each statement to the
+  patched MSYS2 binary unambiguous. The Cygwin LGPL text and exception are
+  included as upstream references; the metadata is not treated as a
+  version-specific GPL assertion.
+- `arpack96.tar.gz` has no separate license file. The Rice BSD text in
+  `ARPACK.txt` was retained from the repository's earlier OSS notice and
+  could not be independently verified against a first-party ARPACK 96
+  license source.
+- The `DOS2UNIX.txt` copy is the dos2unix notice installed with the utility.
+  The release script no longer packages the obsolete Coreutils 5.97 and
+  dos2unix 7.2.3 source archives.
